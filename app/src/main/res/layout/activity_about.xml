@@ -58,7 +58,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp"
             android:autoLink="web"
-            android:text="https://github.com/your-username/billwatt"
+            android:text="https://github.com/nradilahan/BillWatt_NUR-ADILAH-BINTI-AHMAD-NOH_ICT602.git"
             android:textColorLink="@color/teal_primary" />
 
         <TextView
