@@ -107,7 +107,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/amber_accent"
-            android:text="Saved Bills (History)"
+            android:text="History Bills"
             android:textColor="@color/black" />
 
         <Button

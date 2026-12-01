@@ -91,5 +91,17 @@
             android:backgroundTint="#C62828"
             android:text="Delete Record"
             android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btnBackDetail"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/teal_primary"
+            android:minHeight="48dp"
+            android:text="Back"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="15sp" />
     </LinearLayout>
 </ScrollView>

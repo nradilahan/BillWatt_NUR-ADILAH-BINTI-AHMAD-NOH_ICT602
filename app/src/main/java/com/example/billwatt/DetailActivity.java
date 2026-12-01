@@ -32,6 +32,9 @@ public class DetailActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_detail);
 
+        Button btnBackDetail = findViewById(R.id.btnBackDetail);
+        btnBackDetail.setOnClickListener(v -> finish());
+
         dbHelper = new DataHelper(this);
         billId = getIntent().getIntExtra("BILL_ID", -1);
 

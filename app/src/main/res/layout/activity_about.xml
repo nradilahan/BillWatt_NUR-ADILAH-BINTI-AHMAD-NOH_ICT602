@@ -57,9 +57,9 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp"
-            android:autoLink="web"
-            android:text="https://github.com/nradilahan/BillWatt_NUR-ADILAH-BINTI-AHMAD-NOH_ICT602.git"
-            android:textColorLink="@color/teal_primary" />
+            android:text="View in Website"
+            android:textColorLink="@color/teal_primary"
+            android:textSize="15sp" />
 
         <TextView
             android:layout_width="match_parent"
@@ -67,8 +67,19 @@
             android:layout_marginTop="16dp"
             android:background="@color/card_bg"
             android:padding="12dp"
-            android:text="Instructions:\n1. Select a month and enter kWh between 1 and 1000.\n2. Set rebate percentage (0% - 5%) and tap Calculate &amp; Save.\n3. Open Saved Bills (History) to view monthly final costs.\n4. Tap any item to view full details, update values, or delete the record."
+            android:text="Instructions:\n1. Select a month and enter kWh between 1 and 1000.\n2. Set rebate percentage (0% - 5%) and tap Calculate &amp; Save.\n3. Open History Bills to view monthly final costs.\n4. Tap any item to view full details, update values, or delete the record."
             android:textColor="@color/text_primary"
             android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnBackAbout"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/teal_primary"
+            android:text="Back"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="15sp" />
     </LinearLayout>
 </ScrollView>
